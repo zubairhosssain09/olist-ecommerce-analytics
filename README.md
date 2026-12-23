@@ -7,12 +7,12 @@ Finding what drives sales and customer ratings on an online marketplace, and tur
 I focused on five FMCG categories: health & beauty, baby, perfumery, food & drink, and diapers & hygiene.
 
 ## Data and tools
-- Data: the public Olist Brazilian e-commerce dataset (2016–2018)
+- Data: the public Olist Brazilian e-commerce dataset from Kaggle (2016–2018), 15,792 orders in the five categories)
 - Power BI: data cleaning in Power Query, a data model, DAX measures and a 4-page report
 - Excel: 3 statistical tests with the Analysis ToolPak
 
 ## The report
-1. Overview: revenue (2.13M), orders, average order value, rating (4.16), late delivery % (7.3%), revenue by category and by month
+1. Overview: revenue (2.13M), orders, rating (4.16), late delivery % (7.3%), revenue by category and by month
 2. Sellers: top 10 sellers, revenue by seller state, active sellers (855), revenue per seller
 3. Delivery & Reviews: late deliveries by month, delivery days by category, ratings for late vs on-time orders
 4. Findings & Q1 activation plan
