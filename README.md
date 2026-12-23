@@ -36,7 +36,6 @@ I focused on five FMCG categories: health & beauty, baby, perfumery, food & drin
 - Power BI report (.pbix): the full report with the data model and measures
 - Excel file: the 3 tests (t-test and 2 regressions) with their results
 - Report PDF: the 4 report pages, for viewing without Power BI
-- Activation plan PDF: the 3-point plan with the data behind it
 
 ## Limits
 No cost or profit data. 2016 has very few orders. Revenue flattened from March 2018, so the trend may overstate growth. Delivery days explain only about 13% of ratings.
