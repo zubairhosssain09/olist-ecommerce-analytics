@@ -1,4 +1,4 @@
-# Olist-ecommerce-analytics (PowerBI  + Excel)
+# Olist-ecommerce-analytics (Power BI  + Excel)
 
 ## Goal
 Finding what drives sales and customer ratings on an online marketplace, and turning that into an activation plan to grow both.
@@ -7,7 +7,7 @@ Finding what drives sales and customer ratings on an online marketplace, and tur
 I focused on five FMCG categories: health & beauty, baby, perfumery, food & drink, and diapers & hygiene.
 
 ## Data and tools
-- Data: the public Olist Brazilian e-commerce dataset from Kaggle (2016–2018), 15,792 orders in the five categories)
+- Data: the public Olist Brazilian e-commerce dataset from Kaggle (2016–2018), 15,792 orders in the five categories
 - Power BI: data cleaning in Power Query, a data model, DAX measures and a 4-page report
 - Excel: 3 statistical tests with the Analysis ToolPak
 
