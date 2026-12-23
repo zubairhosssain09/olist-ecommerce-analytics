@@ -1,7 +1,7 @@
 # olist-ecommerce-analytics (PowerBI  + Excel)
 
 ## Goal
-Find what drives sales and customer ratings on an online marketplace, and turn that into an activation plan to grow both.
+Finding what drives sales and customer ratings on an online marketplace, and turn that into an activation plan to grow both.
 
 ## Why these categories
 I focused on five FMCG categories: health & beauty, baby, perfumery, food & drink, and diapers & hygiene.
