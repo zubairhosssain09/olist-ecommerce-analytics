@@ -1,4 +1,4 @@
-# olist-ecommerce-analytics (PowerBI  + Excel)
+# Olist-ecommerce-analytics (PowerBI  + Excel)
 
 ## Goal
 Finding what drives sales and customer ratings on an online marketplace, and turn that into an activation plan to grow both.
