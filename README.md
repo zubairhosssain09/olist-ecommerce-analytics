@@ -25,7 +25,7 @@ I focused on five FMCG categories: health & beauty, baby, perfumery, food & drin
 ## Findings
 1. Late deliveries hurt ratings.
 2. A few sellers carry the business: the top 10 sellers bring about 34% of revenue.
-3. Revenue is growing steadily: Jan–Aug 2018 is up 178% on Jan–Aug 2017.
+3. Revenue is growing steadily (based on the regression model, R² = 0.94): Jan–Aug 2018 is up 178% on Jan–Aug 2017.
 
 ## Activation plan
 1. Keep our top sellers with a loyalty discount tied to on-time delivery and good ratings.
